@@ -1,5 +1,7 @@
 # NeuraKeep
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dominiclachance-neurakeep-d1c237a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dominiclachance-neurakeep-d1c237a1)
+
 NeuraKeep is a local-first memory system for AI agents.
 
 It gives Claude Desktop, Claude Code, Codex, OpenClaw, Cursor-style tools, and other MCP clients
